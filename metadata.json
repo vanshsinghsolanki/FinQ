@@ -1,0 +1,6 @@
+{
+  "name": "FinQ",
+  "description": "Your Smart AI Finance Assistant powered by Groq and Qwen3, with dedicated financial calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
